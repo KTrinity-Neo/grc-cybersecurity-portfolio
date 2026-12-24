@@ -1,14 +1,12 @@
 # D05 – Risk Treatment Plan and Remediation Tracker
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Project:** Enterprise Cybersecurity Risk Assessment  
 **Document owner:** GRC Analyst / Assessment Lead  
 **Version:** 1.0  
 **Status:** Draft – proposed treatment plan  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared:** 24 December 2026
-
-> **Simulation notice:** MeridianPay is fictional. The actions, owners, target periods, and evidence described here are proposed planning items, not approved commitments or completed remediation. No control implementation or risk reduction is claimed. In a live engagement, management and risk owners would validate and approve the plan.
 
 ---
 
@@ -35,7 +33,7 @@ The four treatment options are:
 
 ## 3. Treatment priority model
 
-For this simulation, proposed treatment priorities follow the inherent risk ratings from D04:
+For this portfolio exercise, proposed treatment priorities follow the inherent risk ratings from D04:
 
 | Inherent rating | Treatment priority | Proposed planning expectation |
 |---|---|---|
@@ -170,7 +168,7 @@ Where management decides to accept a risk, document the decision using a formal 
 | Review / expiry date | Date when acceptance must be reconsidered |
 | Conditions | Any limits, monitoring, or required actions |
 
-**No risk acceptance is recorded in this simulation.** The table is a template for future governance decisions.
+**No risk acceptance is recorded for this exercise.** The table is a template for future governance decisions.
 
 ## 10. Control validation and residual risk
 
@@ -196,7 +194,7 @@ A useful periodic report should include:
 - Risks accepted by authorised management and their review dates.
 - Material changes to risk exposure.
 
-For this simulated assessment, no implementation metrics are reported because no remediation has actually been performed.
+No implementation metrics are reported because no remediation has actually been performed.
 
 ## 12. Key GRC conclusions
 
