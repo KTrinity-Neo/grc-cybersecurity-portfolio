@@ -249,6 +249,3 @@ This is a simulated document-control record, not evidence of real organisational
 3. [ISO/IEC 27005:2022 – Guidance on managing information security risks](https://www.iso.org/standard/80585.html)
 4. [ISO/IEC 27001 – Information security management systems](https://www.iso.org/standard/27001)
 
-## 11. Next Step
-
-**D02 – Enterprise Asset Inventory:** identify and classify MeridianPay's critical information assets, supporting systems, business owners, data types, dependencies, and confidentiality, integrity, and availability requirements. This inventory will form the foundation for threat analysis and the risk register.
