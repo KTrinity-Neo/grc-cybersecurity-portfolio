@@ -17,8 +17,6 @@
 |---|---|---|
 | 1.0 | 24 December 2026 | Initial governance and responsibility model drafted. |
 
-> **Simulation notice:** All roles and assignments are proposed for fictional MeridianPay. They do not represent actual appointments or approvals.
-
 ## 2. Purpose
 
 This matrix defines proposed governance arrangements and allocates responsibility for developing, approving, implementing, communicating, monitoring, and maintaining the Project 02 policy framework.
