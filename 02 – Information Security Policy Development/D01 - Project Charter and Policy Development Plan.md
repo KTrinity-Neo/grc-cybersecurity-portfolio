@@ -5,7 +5,7 @@
 | Field | Details |
 |---|---|
 | Project | 02 – Information Security Policy Development |
-| Organisation | MeridianPay Financial Services Ltd. (fictional) |
+| Organisation | MeridianPay Financial Services Ltd. |
 | Document ID | GRC-P02-D01 |
 | Version | 1.0 |
 | Status | Draft – Portfolio Simulation |
@@ -15,11 +15,9 @@
 | Classification | Internal – Sample Document |
 | Review cycle | Proposed: Annual, or following a material business, technology, legal, or threat change |
 
-> **Simulation notice:** This charter is a fictional portfolio artefact. It does not evidence an actual engagement, management approval, policy adoption, or control implementation at a real organisation.
-
 ## 2. Executive Summary
 
-This project will develop an organisation-wide Information Security Policy framework for MeridianPay Financial Services Ltd., a fictional Nigerian fintech providing digital payment and financial technology services.
+This project will develop an organisation-wide Information Security Policy framework for MeridianPay Financial Services Ltd., a Nigerian fintech providing digital payment and financial technology services.
 
 The policy framework will establish management direction and minimum security expectations for employees, contractors, privileged users, and relevant third parties. It will define accountability and provide a structured hierarchy of policies, standards, procedures, and guidelines.
 
@@ -129,7 +127,7 @@ The project will use the following phases:
 
 ## 9. Governance and Proposed Roles
 
-The following roles are proposed for the fictional organisation. They are role assignments for the scenario, not named or confirmed office holders.
+The following roles are proposed for MeridianPay. These are proposed role assignments for the scenario, not named or confirmed office holders.
 
 | Role | Proposed responsibility |
 |---|---|
@@ -160,7 +158,7 @@ The following roles are proposed for the fictional organisation. They are role a
 
 ## 11. Assumptions
 
-- MeridianPay is a fictional organisation used consistently across the portfolio.
+- MeridianPay is a organisation used consistently across the portfolio.
 - Scenario details from Project 01 may be used as design inputs but are not verified facts.
 - Management roles and approval authorities are proposed for the purpose of policy design.
 - The organisation processes customer and payment-related information, but the exact data categories and legal obligations would require validation in a real engagement.
@@ -260,7 +258,7 @@ This table is a template only. It must not be populated with invented names, sig
 2. Ensure the policy's mandatory requirements align with the scope and principles in this charter.
 3. Build the supporting policy catalogue and governance model.
 4. Complete lifecycle, exception, awareness, and implementation documents.
-5. Conduct a consistency review across D01–D08 before presenting the package as a completed portfolio simulation.
+5. Conduct a consistency review across D01–D08 before presenting the package as a completed portfolio documentation set.
 
 ---
 
