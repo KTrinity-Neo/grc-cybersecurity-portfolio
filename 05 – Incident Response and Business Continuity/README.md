@@ -11,6 +11,27 @@
 
 Develop a practical framework for preparing for, responding to, and recovering from cybersecurity incidents and business disruptions. The project combines incident response, Business Impact Analysis (BIA), business continuity, disaster recovery, crisis communications, and exercising.
 
+## Incident Response and Service Resilience
+
+Incident response coordinates the handling of a cybersecurity event. Business continuity maintains priority services during disruption, while disaster recovery restores the technology and data services that support them. These activities are coordinated but are not interchangeable.
+
+```mermaid
+flowchart TD
+    A[Prepare: people, plans and capabilities] --> B[Detect and report]
+    B --> C[Analyse and classify]
+    C --> D[Contain]
+    D --> E[Eradicate]
+    E --> F[Recover and validate]
+    F --> G[Post-incident review and improvement]
+    G --> A
+    H[Business Impact Analysis] --> I[Set service priorities and recovery objectives]
+    I --> J[Business Continuity arrangements]
+    I --> K[Disaster Recovery procedures]
+    J --> L[Exercise, review and improve]
+    K --> L
+    L --> H
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
