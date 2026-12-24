@@ -15,9 +15,7 @@
 ### Revision History
 | Version | Date | Description |
 |---|---|---|
-| 1.0 | 24 December 2026 | Initial catalogue created for portfolio simulation. |
-
-> **Simulation notice:** This catalogue proposes a document suite for fictional MeridianPay. It does not confirm that any listed supporting document exists, is approved, or is implemented.
+| 1.0 | 24 December 2026 | Initial catalogue created. |
 
 ## 2. Purpose and Scope
 
