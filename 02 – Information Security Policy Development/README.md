@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project develops a coherent, management-ready information security policy framework for **MeridianPay Financial Services Ltd.**, a fictional Nigerian fintech organisation introduced in Project 01.
+This project develops a coherent, management-ready information security policy framework for **MeridianPay Financial Services Ltd.**, a Nigerian fintech organisation introduced in Project 01.
 
 The purpose is to establish management direction, mandatory security requirements, clear responsibilities, and a controlled lifecycle for creating, approving, communicating, reviewing, and maintaining information security policies.
 
-This project is a **portfolio simulation**. MeridianPay is fictional. No real organisational policies, approvals, control implementations, interviews, or evidence reviews are represented as having occurred.
+**Project Context:** This project uses a simulated organisational environment to demonstrate the development of an information security policy framework. The deliverables are proposed documents and do not represent formal organisational approval or implementation.
 
 ## Business Scenario
 
@@ -73,12 +73,11 @@ Project 01 identified preliminary cybersecurity risk themes for the MeridianPay 
 
 ## Project Status and Integrity
 
-All organisation details and proposed requirements are scenario-based. The deliverables are marked **Draft – Portfolio Simulation**. No approval, implementation, employee acknowledgement, control effectiveness, or compliance is claimed. In a real engagement, the documents would require stakeholder consultation, legal and regulatory validation, formal approval, implementation, and evidence-based review.
+Deliverables are maintained in draft status. Approval, implementation, employee acknowledgement, control effectiveness, and compliance are not claimed. In a real engagement, the documents would require stakeholder consultation, legal and regulatory validation, formal approval, implementation, and evidence-based review.
 
 ---
 
 **Portfolio:** GRC Cybersecurity Portfolio  
 **Project:** 02 – Information Security Policy Development  
-**Organisation:** MeridianPay Financial Services Ltd. (fictional)  
-**Deliverables:** D01–D08  
-
+**Organisation:** MeridianPay Financial Services Ltd.  
+**Deliverables:** D01–D08
