@@ -13,6 +13,23 @@ Demonstrate how an organisation can plan an ISO/IEC 27001:2022 gap assessment, d
 
 The assessment reference is **ISO/IEC 27001:2022 together with Amendment 1:2024**. Amendment 1 adds the need to determine whether climate change is a relevant issue under Clause 4.1 and recognises that interested parties may have climate-related requirements under Clause 4.2.
 
+## ISMS Assessment and Improvement Cycle
+
+The gap assessment reviews the ISMS requirements and applicable controls, evaluates evidence, records potential gaps, and feeds improvement actions back into the management system. The PDCA cycle is a useful management-system model; it is not a substitute for the detailed requirements of ISO/IEC 27001.
+
+```mermaid
+flowchart TD
+    A[PLAN: Context, scope, risks and objectives] --> B[DO: Implement ISMS processes and controls]
+    B --> C[CHECK: Monitor, measure, audit and review]
+    C --> D[ACT: Correct and improve]
+    D --> A
+    E[Clauses 4–10 assessment] --> F[Annex A control applicability and SoA]
+    F --> G[Evidence review]
+    G --> H[Potential gap analysis]
+    H --> I[Improvement roadmap]
+    I --> D
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
