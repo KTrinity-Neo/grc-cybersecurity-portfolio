@@ -1,8 +1,9 @@
-# Enterprise Cybersecurity Risk Assessment
+# D01 – Project Charter and Assessment Plan
 
 **Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
 **Document:** Project Charter and Assessment Plan  
-**Version:** 1.0 | **Status:** Planned – simulation  
+**Document ID:** GRC-P01-D01  
+**Version:** 1.0 | **Status:** Draft – Portfolio Simulation  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared by:** GRC Analyst / Independent Assessment Team  
 **Proposed duration:** 15 business days
@@ -200,11 +201,11 @@ Evidence delays, stakeholder availability, and scope changes may affect this sch
 | D01 | Project Charter and Assessment Plan | Objectives, scope, methodology, roles, schedule, criteria |
 | D02 | Enterprise Asset Inventory | Critical assets, systems, services, owners, dependencies |
 | D03 | Threat and Vulnerability Catalogue | Threat events, vulnerabilities, plausible scenarios |
-| D04 | Cybersecurity Risk Register | Risk statements, causes, impacts, controls, ratings, owners |
-| D05 | Risk Assessment Matrix | Likelihood, impact, scoring bands, prioritisation |
-| D06 | Existing Controls Assessment | Control descriptions, evidence, gaps, effectiveness observations |
-| D07 | Risk Treatment Plan | Decisions, actions, owners, target dates, success measures |
-| D08 | Executive Risk Assessment Report | Key risks, priorities, limitations, recommendations |
+| D04 | Cybersecurity Risk Register and Risk Analysis | Risk statements, causes, impacts, related assets and threats, preliminary ratings, and owners |
+| D05 | Risk Treatment Plan and Remediation Tracker | Treatment decisions, proposed actions, owners, target periods, completion criteria, and tracking |
+| D06 | Security Control Assessment and Evidence Matrix | Control objectives, evidence requirements, assessment procedures, and assessment status |
+| D07 | Assessment Findings and Management Report | Assessment scope, preliminary risk results, evidence gaps, limitations, and management priorities |
+| D08 | Assessment Closure and Continuous Monitoring Plan | Closure criteria, risk handover, monitoring measures, escalation, and governance |
 
 ## 8. Assumptions, Constraints, and Dependencies
 
