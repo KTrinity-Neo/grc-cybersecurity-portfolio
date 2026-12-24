@@ -85,8 +85,8 @@ The following matrix is the proposed assessment baseline for MeridianPay. All st
 | CTRL-018 | Third-party risk management | Suppliers are assessed before engagement and monitored according to service criticality and data access. | RSK-007, RSK-012 | Supplier register, due diligence, contracts, assurance reports, review records | Select critical suppliers and inspect due diligence, contractual obligations, and ongoing monitoring. | Not Assessed |
 | CTRL-019 | Secure application and API development | Applications and APIs follow defined security requirements, testing, change control, and vulnerability remediation. | RSK-005, RSK-002 | Secure development policy, threat models, test reports, code review records, release approvals | Trace selected releases to security requirements, testing, remediation, and approval records. | Not Assessed |
 | CTRL-020 | Security awareness | Personnel receive relevant security awareness training and know how to report suspicious activity. | RSK-003, RSK-010 | Training materials, completion reports, awareness communications, phishing exercise reports | Review training coverage and sample completion records; inspect reporting and follow-up arrangements. | Not Assessed |
-| CTRL-021 | Change management | Production changes are authorised, tested, documented, and reviewed, with emergency changes controlled. | RSK-013 (D03 scenario), RSK-001, RSK-012 | Change policy, change tickets, approvals, test evidence, emergency change records | Sample production changes and trace approval, testing, implementation, and post-change review. | Not Assessed |
-| CTRL-022 | Physical and environmental security | Facilities and equipment supporting critical services are protected from unauthorised access and environmental disruption. | RSK-012, RSK-015 (D03 scenarios) | Physical access policy, visitor logs, access reviews, environmental and power arrangements | Review facility controls and sample access records, subject to agreed scope and authorisation. | Not Assessed |
+| CTRL-021 | Change management | Production changes are authorised, tested, documented, and reviewed, with emergency changes controlled. | TV-013 (D03 threat reference), RSK-001, RSK-012 | Change policy, change tickets, approvals, test evidence, emergency change records | Sample production changes and trace approval, testing, implementation, and post-change review. | Not Assessed |
+| CTRL-022 | Physical and environmental security | Facilities and equipment supporting critical services are protected from unauthorised access and environmental disruption. | RSK-012, TV-015 (D03 threat reference) | Physical access policy, visitor logs, access reviews, environmental and power arrangements | Review facility controls and sample access records, subject to agreed scope and authorisation. | Not Assessed |
 
 ## 6. Evidence request tracker
 
@@ -196,7 +196,7 @@ For an actual assessment, select the applicable framework version, control set, 
 
 | Field | Value |
 |---|---|
-| Document ID | MP-GRC-RA-D06 |
+| Document ID | GRC-P01-D06 |
 | Version | 1.0 |
 | Status | Draft – assessment framework; evidence not supplied |
 | Owner | GRC Analyst / Assessment Lead |
