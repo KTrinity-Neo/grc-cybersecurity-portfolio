@@ -1,14 +1,12 @@
 # D01 – Project Charter and Assessment Plan
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Document:** Project Charter and Assessment Plan  
 **Document ID:** GRC-P01-D01  
 **Version:** 1.0 | **Status:** Draft – Portfolio Simulation  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared by:** GRC Analyst / Independent Assessment Team  
 **Proposed duration:** 15 business days
-
-> **Portfolio disclaimer:** MeridianPay is fictional. All company details and security concerns are scenario assumptions, not claims about a real organisation. No real environment has been accessed, tested, or audited. Later assessment findings must be supported by identified evidence or clearly labelled assumptions.
 
 ## 1. Project Charter
 
@@ -18,7 +16,7 @@ This engagement will assess MeridianPay's assumed cybersecurity risk exposure, i
 
 ### 1.2 Business context
 
-MeridianPay is a fictional Nigerian fintech headquartered in Lagos. It provides digital payments, money transfers, merchant payment processing, customer onboarding, digital wallets, and business payment integrations.
+MeridianPay is a Nigerian fintech headquartered in Lagos. It provides digital payments, money transfers, merchant payment processing, customer onboarding, digital wallets, and business payment integrations.
 
 For this simulation, the organisation is assumed to have approximately 450 employees, 1.2 million customers, 38 IT personnel, five security personnel, and 15 third-party providers. It operates 24/7 and relies on AWS-hosted services, on-premises infrastructure, employee endpoints, customer-facing applications, and external integrations.
 
@@ -89,7 +87,7 @@ Evidence may include asset inventories, architecture diagrams, access procedures
 
 Assessment statements will be labelled as follows:
 
-- **Scenario observation:** Information stated in the fictional case.
+- **Scenario observation:** Information stated in the case study.
 - **Assumption:** A condition adopted because evidence is unavailable.
 - **Evidence reviewed:** A document, configuration extract, or record examined.
 - **Assessment finding:** A conclusion supported by identified evidence and analysis.
@@ -210,7 +208,7 @@ Evidence delays, stakeholder availability, and scope changes may affect this sch
 ## 8. Assumptions, Constraints, and Dependencies
 
 ### Assumptions
-- MeridianPay and its operational details are fictional.
+- The organisation profile and operational details are scenario assumptions.
 - Employee, customer, vendor, and infrastructure figures are scenario assumptions.
 - Security concerns are hypothetical observations, not independently verified findings.
 - Owners are represented by roles unless evidence later supplies names.
