@@ -101,10 +101,10 @@ Accordingly, this report does **not** assert that the fictional organisation has
 | D01 – Project Charter and Assessment Plan | Scope, objectives, methodology, roles, schedule, and assumptions | Completed as simulation |
 | D02 – Enterprise Asset Inventory | 25 proposed assets across seven categories | Completed as scenario inventory |
 | D03 – Threat and Vulnerability Catalogue | 18 potential threat/vulnerability scenarios | Completed as scenario catalogue |
-| D04 – Cybersecurity Risk Register | 12 preliminary inherent risk scenarios | Completed as preliminary analysis |
-| D05 – Risk Treatment Plan | Proposed treatment actions ACT-001 to ACT-012 | Completed as proposals |
-| D06 – Control Assessment and Evidence Matrix | 22 control domains and evidence request categories | Completed as assessment framework |
-| D07 – Management Report | Consolidated management-level report | Current deliverable |
+| D04 – Cybersecurity Risk Register and Risk Analysis | 12 preliminary inherent risk scenarios | Completed as preliminary analysis |
+| D05 – Risk Treatment Plan and Remediation Tracker | Proposed treatment actions ACT-001 to ACT-012 | Completed as proposals |
+| D06 – Security Control Assessment and Evidence Matrix | 22 control domains and evidence request categories | Completed as assessment framework |
+| D07 – Assessment Findings and Management Report | Consolidated management-level report | Current deliverable |
 
 “Completed” refers to completion of the portfolio documents, not verification of the organisation's actual security posture.
 
