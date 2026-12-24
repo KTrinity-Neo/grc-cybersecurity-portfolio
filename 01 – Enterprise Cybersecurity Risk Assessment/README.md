@@ -7,6 +7,22 @@
 
 > **Project context:** This is a simulated portfolio case study. No real organisation or environment has been assessed; control effectiveness and regulatory compliance have not been verified, and no remediation is represented as implemented.
 
+## Risk Assessment Lifecycle
+
+The diagram below shows the assessment workflow used throughout D01–D08. Risk treatment and monitoring are iterative: new evidence or changes in the environment may require reassessment.
+
+```mermaid
+flowchart TD
+    A[Define scope and context] --> B[Identify assets and dependencies]
+    B --> C[Identify threats and vulnerabilities]
+    C --> D[Analyse likelihood and impact]
+    D --> E[Evaluate and prioritise risks]
+    E --> F[Select risk treatment]
+    F --> G[Assign owners and track actions]
+    G --> H[Monitor, review and reassess]
+    H --> B
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
