@@ -1,13 +1,11 @@
 # D08 – Assessment Closure and Continuous Monitoring Plan
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Document ID:** GRC-P01-D08  
 **Version:** 1.0 – Initial simulated document  
 **Status:** Draft for review  
 **Prepared:** 24 December 2026  
 **Classification:** Confidential – Internal Use (simulated)
-
-> **Portfolio disclaimer:** MeridianPay is fictional. This document is a proposed close-out and ongoing monitoring framework for the portfolio exercise. No real organisation, system, control, risk owner, or management approval is represented. All actions and monitoring measures are proposals, not evidence of implementation.
 
 ---
 
@@ -246,7 +244,7 @@ Changes to the assessment method should be documented so risk ratings remain und
 
 ## 13. Final Close-Out Statement
 
-The D01–D08 portfolio deliverables establish a structured, fictional enterprise cybersecurity risk assessment and a proposed monitoring framework. They demonstrate the assessment lifecycle from planning and asset identification through risk analysis, treatment planning, management reporting, and ongoing oversight.
+The D01–D08 portfolio deliverables establish a structured enterprise cybersecurity risk assessment case study and a proposed monitoring framework. They demonstrate the assessment lifecycle from planning and asset identification through risk analysis, treatment planning, management reporting, and ongoing oversight.
 
 The case study does **not** establish the actual security posture of a real organisation. No control effectiveness, residual risk, regulatory compliance, remediation completion, or management approval has been verified.
 
