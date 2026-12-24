@@ -17,8 +17,6 @@
 |---|---|---|
 | 1.0 | 24 December 2026 | Initial lifecycle and document-control procedure drafted. |
 
-> **Simulation notice:** This procedure is proposed for a fictional organisation. No operational document-management process is claimed.
-
 ## 2. Purpose and Scope
 
 This procedure defines how information security policies, standards, procedures, playbooks, and guidelines are initiated, drafted, reviewed, approved, identified, published, maintained, and retired.
