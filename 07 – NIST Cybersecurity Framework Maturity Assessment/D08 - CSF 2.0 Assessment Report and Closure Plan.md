@@ -54,9 +54,9 @@ The matrix is a selected-outcome assessment, not a complete evaluation of all CS
 ## 5. Potential improvement priorities
 
 D06 identifies 12 potential validation topics. The preliminary scenario priorities are:
-- **Critical:** supplier risk governance, asset visibility, identity and access management, and security monitoring coverage.
-- **High:** governance and policy oversight, risk assessment, data/platform security, alert analysis, incident response and recovery.
-- **Moderate:** security awareness effectiveness.
+- **Critical:** supplier risk governance, asset visibility, identity and access management, and security monitoring coverage (4 topics).
+- **High:** governance and policy oversight, risk assessment, data/platform security, alert analysis, incident response and recovery (7 topics).
+- **Moderate:** security awareness effectiveness (1 topic).
 
 These are proposed evidence-collection priorities, not confirmed control failures or actual maturity findings. Residual risk remains Not Assessed.
 
