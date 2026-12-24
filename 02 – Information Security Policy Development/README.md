@@ -81,4 +81,4 @@ All organisation details and proposed requirements are scenario-based. The deliv
 **Project:** 02 – Information Security Policy Development  
 **Organisation:** MeridianPay Financial Services Ltd. (fictional)  
 **Deliverables:** D01–D08  
-**Status:** Completed as a portfolio documentation exercise; proposed for simulated management review
+
