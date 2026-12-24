@@ -23,6 +23,24 @@ The organisation requires a documented policy framework that supports confidenti
 - Establish policy publication, awareness, exception, review, and version-control processes.
 - Map policy topics to recognised frameworks without claiming certification or compliance.
 
+## Information Security Policy Framework
+
+This hierarchy shows how the enterprise policy is supported by more detailed requirements and practical guidance. The lifecycle below describes how policy documents are governed from drafting through review.
+
+```mermaid
+flowchart TD
+    A[Enterprise Information Security Policy] --> B[Supporting Policies]
+    B --> C[Standards]
+    C --> D[Procedures]
+    D --> E[Guidelines and Work Instructions]
+    F[Draft] --> G[Review]
+    G --> H[Management Approval]
+    H --> I[Publish and Communicate]
+    I --> J[Implement and Monitor]
+    J --> K[Periodic Review]
+    K --> F
+```
+
 ## Deliverables
 
 | ID | Deliverable | Document ID | Purpose |
