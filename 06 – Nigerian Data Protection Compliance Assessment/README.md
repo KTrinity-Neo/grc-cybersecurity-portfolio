@@ -11,6 +11,25 @@
 
 Assess the case-study organisation's proposed personal-data processing environment against the Nigeria Data Protection Act 2023 (NDPA) and relevant Nigeria Data Protection Commission (NDPC) requirements, including the General Application and Implementation Directive 2025 (GAID 2025). Identify evidence needed to evaluate accountability, lawful processing, transparency, data-subject rights, security, processor governance, retention, DPIAs and international transfers.
 
+## Personal Data Lifecycle
+
+The diagram illustrates common stages to examine when assessing personal-data processing. Appropriate safeguards, transparency, lawful purpose, retention limits, and data-subject rights should be considered throughout the lifecycle—not only at collection.
+
+```mermaid
+flowchart LR
+    A[Collect] --> B[Use and Process]
+    B --> C[Store and Protect]
+    C --> D[Share or Disclose]
+    D --> E[Retain and Review]
+    E --> F[Delete or Anonymise]
+    C -.-> G[Access, Security and Accountability]
+    G -.-> B
+    H[Data Subject Rights and Transparency] -.-> A
+    H -.-> B
+    H -.-> D
+    H -.-> E
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
