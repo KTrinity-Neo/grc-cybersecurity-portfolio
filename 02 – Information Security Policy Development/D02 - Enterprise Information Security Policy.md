@@ -20,9 +20,7 @@
 
 | Version | Date | Description |
 |---|---|---|
-| 1.0 | 24 December 2026 | Initial policy draft prepared for portfolio simulation. |
-
-> **Simulation notice:** MeridianPay Financial Services Ltd. is fictional. This document is a proposed policy for a portfolio exercise. It has not been approved, adopted, implemented, or tested by a real organisation. No certification or regulatory compliance is claimed.
+| 1.0 | 24 December 2026 | Initial policy draft prepared. |
 
 ---
 
@@ -341,7 +339,7 @@ This policy is intended to be supported by the following Project 02 deliverables
 - D07 – Policy Communication and Security Awareness Plan.
 - D08 – Policy Implementation Roadmap and Review Tracker.
 
-The preliminary risk themes documented in Project 01, Enterprise Cybersecurity Risk Assessment, are design inputs for this policy. They are scenario-based assumptions for a fictional organisation and are not verified control failures or confirmed findings.
+The preliminary risk themes documented in Project 01, Enterprise Cybersecurity Risk Assessment, are design inputs for this policy. They are scenario-based assumptions for a organisation and are not verified control failures or confirmed findings.
 
 ## 12. References and Framework Alignment
 
