@@ -221,7 +221,7 @@ Every update should record the date, author, rationale, evidence, approval where
 
 | Field | Value |
 |---|---|
-| Document ID | MP-GRC-RA-D04 |
+| Document ID | GRC-P01-D04 |
 | Version | 1.0 |
 | Status | Draft – scenario-based assessment |
 | Owner | GRC Analyst / Assessment Lead |
