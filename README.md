@@ -115,7 +115,7 @@ Through these practical exercises, I aim to strengthen my capabilities in:
 
 All organisational scenarios and associated assessments in this portfolio are simulated educational exercises.
 
-FinTrust Financial Services Ltd., where referenced, is a fictional organisation created for practical GRC exercises.
+MeridianPay Financial Services Ltd. is used as a simulated case-study organisation in the GRC portfolio where indicated. Individual project READMEs describe the scenario and scope used for each exercise.
 
 The assessments do not represent actual audits, independent regulatory evaluations, official certifications, or verified compliance claims.
 
