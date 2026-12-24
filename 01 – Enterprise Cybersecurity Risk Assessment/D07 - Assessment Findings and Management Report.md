@@ -1,6 +1,6 @@
 # D07 – Assessment Findings and Management Report
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Assessment:** Enterprise Cybersecurity Risk Assessment  
 **Document ID:** GRC-P01-D07  
 **Version:** 1.0 – Initial simulated report  
@@ -12,7 +12,7 @@
 
 ## 1. Executive Summary
 
-This report consolidates the outputs of the enterprise cybersecurity risk assessment for MeridianPay Financial Services Ltd., a fictional Nigerian fintech providing digital payment, transfer, merchant-processing, wallet, onboarding, and business API services.
+This report consolidates the outputs of the enterprise cybersecurity risk assessment for MeridianPay Financial Services Ltd., a Nigerian fintech represented in this case study as providing digital payment, transfer, merchant-processing, wallet, onboarding, and business API services.
 
 The exercise developed a preliminary asset inventory, threat and vulnerability catalogue, risk register, risk treatment plan, and control evidence matrix. It identified **12 preliminary inherent risk scenarios** for management attention:
 
@@ -23,7 +23,7 @@ The exercise developed a preliminary asset inventory, threat and vulnerability c
 
 The risk scenarios cover privileged cloud access, customer information exposure, ransomware, cloud storage configuration, payment API abuse, transaction record integrity, supplier compromise, security logging, vulnerability management, leaver access, backup recovery, and service continuity.
 
-These results are planning-level assessments based on the fictional scenario and stated assumptions. They are not proof that MeridianPay has these weaknesses. No systems were accessed, no technical tests were performed, and no organisational records or control evidence were supplied or verified.
+These results are planning-level assessments based on the scenario and stated assumptions. They are not proof that MeridianPay has these weaknesses. No systems were accessed, no technical tests were performed, and no organisational records or control evidence were supplied or verified.
 
 **Management message:** prioritise validation of the highest-impact scenarios, obtain reliable evidence from control owners, and only then confirm findings, revise risk ratings, approve treatments, and determine residual risk.
 
@@ -41,7 +41,7 @@ The intended audience includes executive management, the Board or relevant risk 
 
 ## 3. Organisation and Business Context
 
-MeridianPay is a fictional fintech headquartered in Lagos, Nigeria. The scenario assumes approximately 450 employees, 1.2 million customers, 38 IT staff, five security staff, and 15 third-party vendors. It provides 24/7 digital financial services.
+MeridianPay is represented in this case study as a fintech headquartered in Lagos, Nigeria. The scenario assumes approximately 450 employees, 1.2 million customers, 38 IT staff, five security staff, and 15 third-party vendors. It provides 24/7 digital financial services.
 
 The assumed technology environment includes:
 
@@ -51,7 +51,7 @@ The assumed technology environment includes:
 - Web and mobile applications, customer onboarding, CRM, and payment APIs.
 - External payment, identity-verification, and other service providers.
 
-These details define the fictional assessment scenario and have not been independently verified.
+These details define the assessment scenario and have not been independently verified.
 
 ## 4. Scope and Methodology
 
@@ -81,9 +81,9 @@ These bands are defined for this exercise; they are not universal thresholds pre
 
 Inherent risk represents the scenario rating before giving credit to controls. Residual risk represents exposure after relevant controls have been implemented and their operation and effectiveness have been assessed. Residual ratings have not been assigned in this exercise.
 
-## 5. Assessment Limitations and Simulation Disclaimer
+## 5. Assessment Limitations
 
-This is a portfolio case study using a fictional organisation. The following limitations apply:
+This is a portfolio case study. The following limitations apply:
 
 - No live environment, cloud tenant, application, network, or endpoint was accessed.
 - No vulnerability scans, penetration tests, configuration reviews, or log investigations were performed.
@@ -92,7 +92,7 @@ This is a portfolio case study using a fictional organisation. The following lim
 - Control effectiveness and regulatory compliance have not been determined.
 - Proposed owners, actions, and timeframes are illustrative and require management confirmation.
 
-Accordingly, this report does **not** assert that the fictional organisation has confirmed security deficiencies, has experienced incidents, or is compliant or non-compliant with any law, regulation, or standard.
+Accordingly, this report does **not** assert that the organisation has confirmed security deficiencies, has experienced incidents, or is compliant or non-compliant with any law, regulation, or standard.
 
 ## 6. Summary of Work Completed
 
@@ -120,7 +120,7 @@ The preliminary risk register contains 12 inherent risk scenarios. The distribut
 | Low | 0 |
 | **Total** | **12** |
 
-This distribution reflects the assumptions and scoring judgements used in the fictional exercise. It should not be interpreted as a measured risk profile of a real organisation.
+This distribution reflects the assumptions and scoring judgements used in this exercise. It should not be interpreted as a measured risk profile of a real organisation.
 
 ### 7.1 Key risk scenarios requiring validation
 
@@ -223,15 +223,15 @@ Management should ensure that:
 - Risk acceptance is documented, time-bound where appropriate, and approved by an authorised decision-maker.
 - Completed actions are independently or appropriately validated before closure.
 
-The role titles in the supporting documents are proposed responsibilities for the fictional organisation and should be adapted to its actual governance structure if this methodology is reused.
+The role titles in the supporting documents are proposed responsibilities for the organisation and should be adapted to its actual governance structure if this methodology is reused.
 
 ## 12. Regulatory and Standards Considerations
 
-Because MeridianPay is fictional and its precise licence, regulated activities, data flows, and contractual obligations have not been established, this report does not make a regulatory compliance determination.
+Because MeridianPay's precise licence, regulated activities, data flows, and contractual obligations have not been established, this report does not make a regulatory compliance determination.
 
 For a real Nigerian fintech assessment, qualified legal, compliance, and regulatory stakeholders should determine which obligations apply. Depending on the organisation's licence and activities, relevant considerations may include the Nigeria Data Protection Act 2023 and applicable Central Bank of Nigeria requirements, alongside contractual obligations and other applicable laws.
 
-ISO/IEC 27001, ISO/IEC 27005, and NIST publications are used here as assessment references. Their inclusion does not mean the fictional organisation is certified, compliant, or independently assessed against them.
+ISO/IEC 27001, ISO/IEC 27005, and NIST publications are used here as assessment references. Their inclusion does not mean the organisation is certified, compliant, or independently assessed against them.
 
 ## 13. Residual Risk and Risk Acceptance
 
@@ -251,7 +251,7 @@ Risk acceptance does not remove the underlying risk and should follow the organi
 
 ## 14. Conclusion and Next Steps
 
-The assessment exercise has established a structured starting point for understanding MeridianPay's fictional cybersecurity environment. It has produced an asset inventory, threat and vulnerability catalogue, preliminary risk register, proposed treatment plan, and control evidence matrix.
+The assessment exercise has established a structured starting point for understanding MeridianPay's cybersecurity environment as represented in the case study. It has produced an asset inventory, threat and vulnerability catalogue, preliminary risk register, proposed treatment plan, and control evidence matrix.
 
 The most important next step is evidence validation. Management should arrange for control owners to provide the requested records, assessors should document the evidence reviewed, and each potential risk should be confirmed, revised, or closed based on the results.
 
