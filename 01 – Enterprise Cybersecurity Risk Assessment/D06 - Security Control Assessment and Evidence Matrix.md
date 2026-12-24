@@ -1,14 +1,12 @@
 # D06 – Security Control Assessment and Evidence Matrix
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Project:** Enterprise Cybersecurity Risk Assessment  
 **Document owner:** GRC Analyst / Assessment Lead  
 **Version:** 1.0  
 **Status:** Draft – assessment framework; evidence not supplied  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared:** 24 December 2026
-
-> **Simulation notice:** MeridianPay is fictional. This document defines a proposed control assessment approach and evidence matrix. No production systems, configurations, policies, or control records have been inspected. Control statuses are therefore recorded as **Not Assessed**, not effective, ineffective, compliant, or non-compliant.
 
 ---
 
@@ -110,7 +108,7 @@ Use the following evidence identifiers to manage requests and responses. These a
 | CTRL-E14 | Security training and awareness records | HR / Security | CTRL-020 |
 | CTRL-E15 | Physical access and environmental protection records | Facilities / IT Operations | CTRL-022 |
 
-**Evidence status:** No items have been supplied or inspected in this simulation. Each request remains pending.
+**Evidence status:** No items have been supplied or inspected for this portfolio exercise. Each request remains pending.
 
 ## 7. Assessment workpaper template
 
@@ -175,7 +173,7 @@ For an actual assessment, select the applicable framework version, control set, 
 
 ## 10. Assessment limitations and assumptions
 
-- The environment and organisation are fictional.
+- The environment and organisation are represented through scenario assumptions.
 - No live system access or technical testing has been performed.
 - No policies, screenshots, exports, logs, contracts, or audit records have been inspected.
 - All controls are currently Not Assessed.
