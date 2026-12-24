@@ -18,8 +18,6 @@
 |---|---|---|
 | 1.0 | 24 December 2026 | Initial proposed implementation roadmap and review tracker created. |
 
-> **Simulation notice:** This is a proposed plan, not evidence that activities have been funded, scheduled, completed, or approved. Tracker statuses are planning states only.
-
 ## 2. Purpose
 
 This roadmap sequences the review, approval, communication, and operationalisation of Project 02. It provides a tracker for implementation dependencies, policy reviews, and proposed measures.
