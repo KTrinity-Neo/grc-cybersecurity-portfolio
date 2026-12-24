@@ -1,7 +1,7 @@
 # D08 – Assessment Closure and Continuous Monitoring Plan
 
 **Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
-**Document ID:** D08  
+**Document ID:** GRC-P01-D08  
 **Version:** 1.0 – Initial simulated document  
 **Status:** Draft for review  
 **Prepared:** 24 December 2026  
