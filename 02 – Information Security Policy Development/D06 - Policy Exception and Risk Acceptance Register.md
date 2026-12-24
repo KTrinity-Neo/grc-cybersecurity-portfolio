@@ -17,8 +17,6 @@
 |---|---|---|
 | 1.0 | 24 December 2026 | Initial exception process and blank register template created. |
 
-> **Simulation notice:** No actual exception requests or approvals are recorded. The register is a blank portfolio template.
-
 ## 2. Purpose
 
 This document defines how requests to deviate from an information security policy requirement are assessed, approved, recorded, monitored, and closed. It provides a register structure for temporary exceptions and risk acceptance decisions.
