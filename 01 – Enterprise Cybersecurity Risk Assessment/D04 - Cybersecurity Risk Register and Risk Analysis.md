@@ -1,14 +1,12 @@
 # D04 – Cybersecurity Risk Register and Risk Analysis
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Project:** Enterprise Cybersecurity Risk Assessment  
 **Document owner:** GRC Analyst / Assessment Lead  
 **Version:** 1.0  
 **Status:** Draft – scenario-based assessment  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared:** 24 December 2026
-
-> **Simulation notice:** MeridianPay is fictional. The risks and scores in this document are illustrative assessment hypotheses, not verified findings or measured exposure from a real organisation. Likelihood and impact ratings are preliminary and based on the scenario assumptions in D01–D03. No control effectiveness or residual-risk reduction is claimed without evidence.
 
 ---
 
@@ -30,7 +28,7 @@ Each risk is written using a cause–event–impact structure:
 
 Inherent risk is the level of risk before considering the effect of controls.
 
-For this simulation:
+For this assessment scenario:
 
 **Inherent Risk Score = Likelihood × Impact**
 
@@ -158,7 +156,7 @@ Risk acceptance must be approved by an authorised risk owner in accordance with 
 
 ## 7. Proposed remediation tracking
 
-The following target periods are planning proposals for this simulation. They are not confirmed commitments or completed remediation dates.
+The following target periods are planning proposals for this portfolio exercise. They are not confirmed commitments or completed remediation dates.
 
 | Priority | Risk IDs | Proposed target period | Management attention |
 |---|---|---|---|
@@ -196,7 +194,7 @@ The following evidence is needed before determining whether controls reduce inhe
 | EVD-029 | Employee access lifecycle and periodic access review records | RSK-010 |
 | EVD-030 | Business impact analysis, RTO/RPO, and continuity test results | RSK-011, RSK-012 |
 
-**Evidence status:** Not supplied or independently inspected in this simulation. Residual risk remains undetermined.
+**Evidence status:** Not supplied or independently inspected for this portfolio exercise. Residual risk remains undetermined.
 
 ## 10. Risk register maintenance
 
