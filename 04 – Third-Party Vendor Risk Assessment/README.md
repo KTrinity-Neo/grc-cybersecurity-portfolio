@@ -13,6 +13,24 @@ Demonstrate a practical third-party risk management (TPRM) lifecycle: identify s
 
 The exercise covers ICT and business service providers that may process personal data, access organisational systems, support critical services, or create material operational dependencies.
 
+## Third-Party Risk Management Lifecycle
+
+The lifecycle connects supplier onboarding and due diligence with risk-based oversight throughout the relationship. Monitoring intensity should reflect the supplier's criticality, access, data handled, and service dependency.
+
+```mermaid
+flowchart TD
+    A[Identify business need and supplier] --> B[Inventory and classify criticality]
+    B --> C[Due diligence and evidence request]
+    C --> D[Assess inherent risk]
+    D --> E[Contractual safeguards and approval]
+    E --> F[Onboard and manage supplier]
+    F --> G[Monitor performance, security and changes]
+    G --> H[Periodic or event-driven reassessment]
+    H --> I{Continue relationship?}
+    I -->|Yes| F
+    I -->|No| J[Exit, revoke access and return or delete data]
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
