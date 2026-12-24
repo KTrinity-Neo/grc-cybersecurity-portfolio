@@ -1,14 +1,12 @@
 # D02 – Enterprise Asset Inventory
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Project:** Enterprise Cybersecurity Risk Assessment  
 **Document owner:** GRC Analyst / Assessment Lead  
 **Version:** 1.0  
 **Status:** Draft – scenario-based inventory  
 **Classification:** Confidential – Internal Use (simulated)  
 **Prepared:** 24 December 2026
-
-> **Simulation notice:** MeridianPay is fictional. Asset names, owners, data types, dependencies, and ratings below are proposed scenario details for a portfolio exercise. They are not verified records from a real organisation. In a live engagement, the inventory would be validated with system owners and supporting evidence.
 
 ---
 
@@ -133,7 +131,7 @@ The following evidence should be requested:
 
 ### Evidence status
 
-All evidence items above are **requested / not supplied** in this simulation. No evidence has been independently inspected. The asset register is therefore a preliminary scenario inventory.
+All evidence items above are **requested / not supplied** for this portfolio exercise. No evidence has been independently inspected. The asset register is therefore a preliminary scenario inventory.
 
 ## 7. Asset management recommendations
 
