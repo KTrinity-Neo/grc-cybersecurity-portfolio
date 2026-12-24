@@ -166,7 +166,7 @@ Priority selection is preliminary and based on the scenario's assumed business c
 
 | Field | Value |
 |---|---|
-| Document ID | MP-GRC-RA-D02 |
+| Document ID | GRC-P01-D02 |
 | Version | 1.0 |
 | Status | Draft – scenario-based |
 | Owner | GRC Analyst / Assessment Lead |
