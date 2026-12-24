@@ -13,6 +13,21 @@ Establish a structured assessment of cybersecurity risk governance and managemen
 
 The CSF describes cybersecurity outcomes; it does not prescribe one mandatory implementation method. Organisational Profiles are used to describe current and target outcomes, while Implementation Tiers characterise the rigor of cybersecurity risk governance and management practices. These concepts must not be conflated. [NIST CSF 2.0](https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20) | [NIST Profiles guidance](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-creating-and-using-organizational)
 
+## NIST CSF 2.0 Core Functions
+
+The six CSF Functions provide a common structure for understanding and managing cybersecurity risk. They are interconnected and ongoing—not a sequential checklist. The portfolio's selected-outcome assessment considers each Function while recognising that current-state ratings require supporting evidence.
+
+```mermaid
+flowchart TB
+    R[Cybersecurity Risk Management]
+    R --> GV[ GOVERN<br/>Strategy, expectations and oversight ]
+    R --> ID[ IDENTIFY<br/>Assets, context and risks ]
+    R --> PR[ PROTECT<br/>Safeguards ]
+    R --> DE[ DETECT<br/>Find and analyse events ]
+    R --> RS[ RESPOND<br/>Incident action ]
+    R --> RC[ RECOVER<br/>Restore and improve ]
+```
+
 ## Deliverables
 
 | ID | Document | Purpose |
