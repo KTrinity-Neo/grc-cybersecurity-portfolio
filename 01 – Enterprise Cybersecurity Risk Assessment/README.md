@@ -1,11 +1,11 @@
 # Enterprise Cybersecurity Risk Assessment
 
-**Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
+**Organisation:** MeridianPay Financial Services Ltd.  
 **Project:** Enterprise Cybersecurity Risk Assessment  
 **Portfolio status:** D01–D08 documentation prepared as a simulation  
 **Version:** 1.0
 
-> **Simulation notice:** MeridianPay is fictional. The documents in this folder are portfolio exercises based on scenario assumptions. No real organisation or environment has been assessed, no control effectiveness or regulatory compliance has been verified, and no remediation is represented as implemented.
+> **Project context:** This is a simulated portfolio case study. No real organisation or environment has been assessed; control effectiveness and regulatory compliance have not been verified, and no remediation is represented as implemented.
 
 ## Deliverables
 
