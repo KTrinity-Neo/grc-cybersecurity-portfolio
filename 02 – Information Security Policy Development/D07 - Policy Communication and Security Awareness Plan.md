@@ -18,8 +18,6 @@
 |---|---|---|
 | 1.0 | 24 December 2026 | Initial communication and awareness plan drafted. |
 
-> **Simulation notice:** This plan describes proposed activities only. No training, communication, acknowledgement, or awareness results are claimed.
-
 ## 2. Purpose and Objectives
 
 This plan describes how relevant personnel and third parties should be made aware of the Enterprise Information Security Policy, understand their responsibilities, access current documents, and report security concerns.
