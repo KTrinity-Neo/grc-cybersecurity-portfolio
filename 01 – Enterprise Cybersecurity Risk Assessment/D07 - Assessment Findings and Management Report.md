@@ -2,7 +2,7 @@
 
 **Organisation:** MeridianPay Financial Services Ltd. (fictional case study)  
 **Assessment:** Enterprise Cybersecurity Risk Assessment  
-**Document ID:** D07  
+**Document ID:** GRC-P01-D07  
 **Version:** 1.0 – Initial simulated report  
 **Status:** Draft for review  
 **Prepared by:** Cybersecurity / GRC Assessment Team (simulated)  
